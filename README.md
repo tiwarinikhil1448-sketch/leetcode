@@ -28,6 +28,7 @@
 |  |
 | ------- |
 | [0442-find-all-duplicates-in-an-array](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0567-permutation-in-string](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0567-permutation-in-string) |
 | [1207-unique-number-of-occurrences](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/1207-unique-number-of-occurrences) |
 ## Sorting
 |  |
@@ -68,11 +69,13 @@
 | [0189-rotate-array](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0344-reverse-string) |
+| [0567-permutation-in-string](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0567-permutation-in-string) |
 ## String
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0344-reverse-string) |
+| [0567-permutation-in-string](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0567-permutation-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Stack
 |  |
@@ -82,4 +85,8 @@
 |  |
 | ------- |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
+## Sliding Window
+|  |
+| ------- |
+| [0567-permutation-in-string](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
