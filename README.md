@@ -15,6 +15,7 @@
 ## Array
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0054-spiral-matrix) |
 | [0088-merge-sorted-array](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0189-rotate-array) |
@@ -88,9 +89,14 @@
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0054-spiral-matrix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Sliding Window
 |  |
 | ------- |
 | [0567-permutation-in-string](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0567-permutation-in-string) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
