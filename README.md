@@ -7,6 +7,7 @@
 | [0029-divide-two-integers](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0029-divide-two-integers) |
 | [0069-sqrtx](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0204-count-primes) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -20,6 +21,7 @@
 | [0088-merge-sorted-array](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0204-count-primes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0283-move-zeroes) |
 | [0410-split-array-largest-sum](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0410-split-array-largest-sum) |
@@ -109,4 +111,24 @@
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
