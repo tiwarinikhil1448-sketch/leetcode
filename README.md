@@ -13,12 +13,14 @@
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0029-divide-two-integers) |
+| [0078-subsets](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0136-single-number) |
 ## Array
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0189-rotate-array) |
@@ -141,4 +143,8 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0509-fibonacci-number) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/tiwarinikhil1448-sketch/leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
